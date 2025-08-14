@@ -1,0 +1,160 @@
+﻿ID,rtuAddress,caption,value,unit,type
+0,1300,Ntc number,4,num,SPA
+1,1301,Serial battery number,16,num,SPA
+2,1302,Battery high voltage recovery,"56,00",V,SPA
+3,1303,Battery high voltage alarm,"56,80",V,SPA
+4,1304,Battery over voltage recovery,"56,00",V,SPA
+5,1305,Battery over voltage protection,"57,60",V,SPA
+6,1306,Battery low voltage recovery,"46,40",V,SPA
+7,1307,Battery low voltage alarm,"44,80",V,SPA
+8,1308,Battery under voltage recovery,"46,40",V,SPA
+9,1309,Battery under voltage protection,"43,20",V,SPA
+10,130A,Cell high voltage recovery,"3,500",V,SPA
+11,130B,Cell high voltage alarm,"3,550",V,SPA
+12,130C,Cell over voltage recovery,"3,500",V,SPA
+13,130D,Cell over voltage protection,"3,600",V,SPA
+14,130E,Cell low voltage recovery,"2,900",V,SPA
+15,130F,Cell low voltage alarm,"2,800",V,SPA
+16,1310,Cell under voltage recovery,"2,900",V,SPA
+17,1311,Cell under voltage protection,"2,700",V,SPA
+18,1312,Cell under voltage failure,"2,000",V,SPA
+19,1313,Cell diff pressure protection,"1,000",V,SPA
+20,1314,Diff pressure protection recovery,"0,500",V,SPA
+21,1315,Charge over current recovery,203,A,SPA
+22,1316,Charge over current alarm,205,A,SPA
+23,1317,Charge over current protection,210,A,SPA
+24,1318,Charge over current delay,"10,0",s,SPA
+25,1319,Secondary charge over current protection,300,A,SPA
+26,131A,Secondary charge over current delay,300,ms,SPA
+27,131B,Discharge over current recovery,-203,A,SPA
+28,131C,Discharge over current alarm,-205,A,SPA
+29,131D,Discharge over current protection,-210,A,SPA
+30,131E,Discharge over current delay,"10,0",s,SPA
+31,131F,Secondary discharge over current protection,-350,A,SPA
+32,1320,Secondary discharge over current  delay,300,ms,SPA
+33,1323,Over current recovery delay,"60,0",s,SPA
+34,1324,Number of over current lock times,5,times,SPA
+35,1325,Charge current Limit duration,"300,0",s,SPA
+36,1326,Pluse current limiting current,205,A,SPA
+37,1327,Pluse current limiting time,"1,0",s,SPA
+38,132B,Short-circuit precharge completion rate,"100,0",%,SPA
+39,132C,Normal precharge completion rate,"80,0",%,SPA
+40,132D,Abnormal precharge completion rate,"20,0",%,SPA
+41,132E,Precharge over time,"5,0",s,SPA
+42,132F,Charge high temperature recovery,"40,0",℃,SPA
+43,1330,Charge high temperature alarm,"42,0",℃,SPA
+44,1331,Charge over temperature recovery,"40,0",℃,SPA
+45,1332,Charge over temperature protection,"46,0",℃,SPA
+46,1333,Charge low temperature recovery,"12,0",℃,SPA
+47,1334,Charge low temperature alarm,"10,0",℃,SPA
+48,1335,Charge under temperature recovery,"5,0",℃,SPA
+49,1336,Charge under temperature protection,"4,0",℃,SPA
+50,1337,Discharge high temperature recovery,"40,0",℃,SPA
+51,1338,Discharge high temperature alarm,"45,0",℃,SPA
+52,1339,Discharge over temperature recovery,"45,0",℃,SPA
+53,133A,Discharge over temperature protection,"50,0",℃,SPA
+54,133B,Discharge low temperature recovery,"5,0",℃,SPA
+55,133C,Discharge low temperature alarm,"4,0",℃,SPA
+56,133D,Discharge under temperature recovery,"5,0",℃,SPA
+57,133E,Discharge under temperature protection,"2,0",℃,SPA
+58,133F,High ambient temperature recovery,"40,0",℃,SPA
+59,1340,High ambient temperature alarm,"45,0",℃,SPA
+60,1341,Over ambient temperature recovery,"40,0",℃,SPA
+61,1342,Over ambient temperature protection,"50,0",℃,SPA
+62,1343,Low ambient temperature recovery,"3,0",℃,SPA
+63,1344,Low ambient temperature alarm,"2,0",℃,SPA
+64,1345,Under ambient temperature recovery,"3,0",℃,SPA
+65,1346,Under ambient temperature protection,"0,0",℃,SPA
+66,1347,Power high temperature recovery,"85,0",℃,SPA
+67,1348,power high temperature alarm,"95,0",℃,SPA
+68,1349,Power over temperature recovery,"85,0",℃,SPA
+69,134A,Power over temperature protection,"110,0",℃,SPA
+70,134B,Temperature regulate stop,"10,0",℃,SPA
+71,134C,Temperature regulate open,"0,0",℃,SPA
+72,134D,Equalization high temperature prohibition,"50,0",℃,SPA
+73,134E,Equalization low temperature prohibition,"0,0",℃,SPA
+74,134F,Static equalization timing,10,H,SPA
+75,1350,Equalization open voltage,"3,420",V,SPA
+76,1351,Equalization open difference pressure,"0,050",V,SPA
+77,1352,Equalization stop difference pressure,"0,040",V,SPA
+78,1353,Power supply SOC ,"95,0",%,SPA
+79,1354,SOC low recovery,"1,0",%,SPA
+80,1355,SOC low alarm,"0,0",%,SPA
+81,1356,SOC protection recovery,"1,0",%,SPA
+82,1357,SOC low protection,"0,0",%,SPA
+83,1358,Rated battery  capacity,"290,00",Ah,SPA
+84,1359,Total battery capacity,"290,00",Ah,SPA
+85,135A,Battery remaining capacity,"179,51",Ah,SPA
+86,135B,Stand-by time,48,H,SPA
+87,135C,Forced output delay,"6,0",s,SPA
+88,135D,Forced output splite,240,Min,SPA
+89,135E,Number of forced output ,100,times,SPA
+90,135F,Compensation site 1,7,Cell,SPA
+91,1360,Compensation site 1 resistance,"0,0",mΩ,SPA
+92,1361,Compensating site 2,13,Cell,SPA
+93,1362,Compensation site 2 resistance,"0,0",mΩ,SPA
+94,1363,Cell diff pressure alarm,50,mV,SPA
+95,1364,Diff pressure alarm recovery,30,mV,SPA
+96,1365,Charging request voltage,"55,90",V,SPA
+97,1366,Charging request current,200,A,SPA
+98,1367,Discharge request current,-200,A,SPA
+99,1400,Cell high voltage alarm,1,-,SFA
+100,1401,Cell over voltage protection,1,-,SFA
+101,1402,Cell low voltage alarm,1,-,SFA
+102,1403,Cell under voltage protection,1,-,SFA
+103,1404,Battery high voltage alarm,1,-,SFA
+104,1405,Battery over voltage protection,1,-,SFA
+105,1406,Battery low voltage alarm,1,-,SFA
+106,1407,Battery under voltage protection,1,-,SFA
+107,1408,Charge high temperature alarm,1,-,SFA
+108,1409,Charge over temperature protection,1,-,SFA
+109,140A,Charge low temperature alarm,1,-,SFA
+110,140B,Charge under temperature protection,1,-,SFA
+111,140C,Discharge high temperature alarm,1,-,SFA
+112,140D,Discharge over temperature protection,1,-,SFA
+113,140E,Discharge low temperature alarm,1,-,SFA
+114,140F,Discharge under temperature protection,1,-,SFA
+115,1410,High ambient temperature alarm,1,-,SFA
+116,1411,Over ambient temperature protection,1,-,SFA
+117,1412,Low ambient temperature alarm,1,-,SFA
+118,1413,Under ambient temperature protection,1,-,SFA
+119,1414,Power high temperature alarm,1,-,SFA
+120,1415,Power over temperature protection,1,-,SFA
+121,1416,Cell temperature low heating,0,-,SFA
+122,1419,Heat dissipation turned on,0,-,SFA
+123,141A,CapLeds idle display ,0,-,SFA
+124,1420,Charge current alarm,1,-,SFA
+125,1421,Charge over current protection,1,-,SFA
+126,1422,Secondary charge over current protection,1,-,SFA
+127,1423,Discharge current alarm,1,-,SFA
+128,1424,Discharge over current protection,1,-,SFA
+129,1425,Secondary discharge over current protection,1,-,SFA
+130,1428,Output short-circuit lock,1,-,SFA
+131,142A,Secondary charge over current lock,1,-,SFA
+132,142B,Secondary discharge over current lock,1,-,SFA
+133,1430,Low SOC alarm,1,-,SFA
+134,1431,Intermittent charge,0,-,SFA
+135,1432,External switch control,1,-,SFA
+136,1433,Static stand-by sleep,1,-,SFA
+137,1434,History data recording,1,-,SFA
+138,1435,Under SOC protect,1,-,SFA
+139,1436,Active-limited current,0,-,SFA
+140,1437,Passive-limited current,0,-,SFA
+141,1438,Equilibrium module to open,0,-,SFA
+142,1439,Static equilibrium indicate,0,-,SFA
+143,143A,Static equilibrium overtime,1,-,SFA
+144,143B,Equalization temperature limit,1,-,SFA
+145,1441,LCD display,1,-,SFA
+146,1442,Manual forced output,0,-,SFA
+147,1443,Auto forced output,0,-,SFA
+148,1445,Aerosol detection function,0,-,SFA
+149,1446,Aerosol normally disconnected mode,0,-,SFA
+150,1447,Current detector temperature compensation,0,-,SFA
+151,1448,NTC failure,1,-,SFA
+152,1449,AFE failure,1,-,SFA
+153,144A,Charge mosfets failure,1,-,SFA
+154,144B,Discharge mosfets failure,1,-,SFA
+155,144C,Cell diff failure,1,-,SFA
+156,144D,Cell break,1,-,SFA
+157,144E,Key failure,1,-,SFA
+158,170a,RemoteModualName,BMS16S200A-SP05B,-,VIA
